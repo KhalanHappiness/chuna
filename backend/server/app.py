@@ -38,7 +38,8 @@ CORS(app, origins=[
     "http://localhost:3000",
     "http://localhost:5173",
     "https://chuna.vercel.app",
-    "https://www.chunasacco.co.ke"
+    "https://www.chunasacco.co.ke",
+    "https://chuna-7s36-h9d4zq7k2-chuna-saccos-projects.vercel.app"
 ], supports_credentials=True)
 
 
